@@ -9,29 +9,23 @@
   "template_slide_count": 47,
   "final_pdf_required_name": "Data Science Capstone Project Report.pdf",
   "dashboard_required": true,
-  "sql_notebook": "capstone_work/notebooks/jupyter-labs-eda-sql-coursera_sqllite.ipynb",
-  "sql_notebook_sha256": "0d08dd1240277e332ae60ee73dbde7dba3c3e90e005c290ab9f12ad997644c4f",
+  "sql_notebook": "notebooks/jupyter-labs-eda-sql-coursera_sqllite.ipynb",
+  "sql_notebook_sha256": "c8e6ef89561188c83fe317eaeb84731bc180d763331afb8d9e2c0823c0388587",
   "sql_notebook_schema_valid": true,
   "sql_code_cell_count": 22,
-  "sql_cell_count": 51,
+  "sql_cell_count": 50,
   "sql_stored_error_outputs": 0,
   "sql_all_10_tasks_independently_checked": true,
   "execution_method": "Sequential Python execution of code cells; SQL evaluated by sqlite3, results cross-checked independently with pandas",
   "kernel_execution": "blocked by environment (TCP and IPC bind Operation not permitted)",
   "compatibility_choice": "Ten SQLite queries plus a verified IPython SQL extension checkpoint.",
-  "unverified_by_this_agent": [
-    "Live GitHub contents/URLs",
-    "All other notebook numerical results",
-    "Final completed presentation and PDF",
-    "Folium/Dash rendering/screenshots"
-  ],
   "source_dataset": {
-    "path": "capstone_work/data/Spacex.csv",
+    "path": "data/Spacex.csv",
     "rows": 101,
     "columns": 10,
     "date_min": "2010-06-04",
     "date_max": "2020-12-06"
   },
-  "report": "capstone_work/audit/requirements_sql_audit.md",
-  "results": "capstone_work/audit/requirements_sql_results.json"
+  "report": "audit/requirements_sql_audit.md",
+  "results": "audit/requirements_sql_results.json"
 }

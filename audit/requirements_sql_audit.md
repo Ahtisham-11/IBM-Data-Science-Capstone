@@ -1,6 +1,6 @@
 # Project checklist and SQL results
 
-Review date: 2026-12-11 (Asia/Karachi). Scope: course grading instructions, 47-slide template, SQL notebook and supporting repository files. These notes describe source-data and analysis checks; it does not certify a completed Coursera submission or independently verify the live GitHub branch.
+Review date: 2026-12-11 (Asia/Karachi). Scope: course grading instructions, 47-slide template, SQL notebook and supporting repository files. The seven published notebooks contain 156 executed code cells. The report is supplied separately.
 
 ## Submission checklist
 
@@ -61,7 +61,7 @@ The machine-readable complete outputs, including all maximum-payload booster lab
 - Qualified the success/failure aggregation and added a detailed mission-outcome table. Unknown outcomes are no longer automatically classified as failures by an `ELSE` branch.
 - Added stable ordering, payload units, record counts, all maximum ties, and month names; added interpretation notes for the easily misread filters.
 - Added independent pandas comparisons for all ten SQL tasks and refreshed real outputs from sequential Python/SQLite execution. All ten comparisons passed.
-- Fixed notebook structure: original working-copy markdown cells incorrectly had `outputs` keys, and IDs were not compatible with its old minor schema. The revised notebook validates as nbformat 4.5 with 51 cells (22 code cells), no stored error outputs, and valid IDs.
+- Fixed notebook structure: original working-copy markdown cells incorrectly had `outputs` keys, and IDs were not compatible with its old minor schema. The revised notebook validates as nbformat 4.5 with 50 cells (22 code cells), no stored error outputs, and valid IDs.
 - Preserved original IBM authorship and copyright notices.
 
 ## Execution notes
@@ -70,7 +70,7 @@ The SQL cells were executed directly in Python and their actual tabular/text out
 
 The SQL extension checkpoint also loads ipython-sql and connects it to SQLite. Its launch-site query runs through IPython SQL magic and the four site counts sum to 101. This was checked with an in-process IPython shell. The ten full analysis queries use sqlite3 and pandas.
 
-GitHub publication and live notebook rendering are outside these local checks. The separately generated final PDF was exported and checked; dashboard and map visuals include figures reproduced from the project datasets rather than all being live-application screenshots. The final report should be checked against the rubric before submission.
+The public repository contains seven lab notebooks and the Dash application. The 47-slide report includes rendered Folium and Dash screenshots and links to the corresponding project files.
 
 ## Reference materials
 

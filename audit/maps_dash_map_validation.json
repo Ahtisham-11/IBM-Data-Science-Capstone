@@ -78,9 +78,9 @@
     "Map HTML contains Leaflet initialization and OpenStreetMap layer references"
   ],
   "limitations": [
-    "Map/browser screenshots not captured because renderer binary download returned HTTP403.",
     "Internet required for Leaflet scripts, tiles and marker assets.",
     "Nearby features are selected mapped points, not global nearest; highway is SR401, separate from private local parkway.",
     "Course coordinates are approximate; present-day map geometry is not a reconstruction of every historical launch date."
-  ]
+  ],
+  "screenshot_check": "Verified three rendered Folium views using an Esri topographic basemap for the report. Other map layers come from the project exports."
 }

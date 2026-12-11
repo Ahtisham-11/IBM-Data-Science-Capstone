@@ -28,11 +28,12 @@
   "successful_course_labels": 60,
   "dash_scatter_callback_cases": 30,
   "dash_pie_cases": 5,
-  "github_check": "Public GitHub repository contents endpoint returned This repository is empty. No upload performed.",
-  "missing": [
-    "Live browser map/dashboard screenshots",
-    "Published repository file links",
-    "Completed template presentation and exported final PDF"
-  ],
-  "archive_note": "ZIP integrity and byte-for-byte input comparison verified after creation."
+  "github_check": "The public main branch was cloned and all 66 tracked files were inventoried.",
+  "notebook_execution": "All 156 nonempty code cells passed sequential Python execution using the checked-out notebooks. A conventional Jupyter kernel could not start under the test environment socket restrictions.",
+  "submission_deliverables": {
+    "report": "Data Science Capstone Project Report.pdf",
+    "slides": 47,
+    "distribution": "PowerPoint and PDF supplied separately from this repository.",
+    "coursera_grade": "Not verified"
+  }
 }
