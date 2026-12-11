@@ -1,0 +1,86 @@
+{
+  "source_rows": 56,
+  "site_count": 4,
+  "successful_landings": 24,
+  "outcome_markers": 56,
+  "notebook_schema": "nbformat4.5 valid",
+  "code_cells_executed": 24,
+  "error_outputs": 0,
+  "execution_method": "Sequential Python AST execution; no Jupyter kernel/UI test",
+  "html_files": {
+    "map_sites.html": {
+      "exists": true,
+      "bytes": 21932,
+      "leaflet_js_present": true
+    },
+    "map_launch_outcomes.html": {
+      "exists": true,
+      "bytes": 128542,
+      "leaflet_js_present": true
+    },
+    "map_proximity_example.html": {
+      "exists": true,
+      "bytes": 30595,
+      "leaflet_js_present": true
+    },
+    "map_proximity_local.html": {
+      "exists": true,
+      "bytes": 24582,
+      "leaflet_js_present": true
+    }
+  },
+  "proximity_distances": [
+    {
+      "Feature": "Atlantic coastline",
+      "Latitude": 28.564217478277158,
+      "Longitude": -80.56812809513677,
+      "Distance_km": 0.857,
+      "Source": "https://www.openstreetmap.org/way/22322002",
+      "Qualification": "Approximate nearest point on this mapped coastline segment; current map, not a surveyed coastline."
+    },
+    {
+      "Feature": "NASA Railroad branch",
+      "Latitude": 28.564743644959723,
+      "Longitude": -80.58664361310043,
+      "Distance_km": 0.975,
+      "Source": "https://www.openstreetmap.org/way/96332393",
+      "Qualification": "Selected mapped branch for an interpretable regional comparison; an anonymous spur lies closer to the approximate course site coordinate. Rail operation is not verified."
+    },
+    {
+      "Feature": "Samuel C Phillips Parkway",
+      "Latitude": 28.563847168183663,
+      "Longitude": -80.57085501783492,
+      "Distance_km": 0.587,
+      "Source": "https://www.openstreetmap.org/way/136038500",
+      "Qualification": "OSM tags this as a private, unclassified road; it is not being presented as a public highway."
+    },
+    {
+      "Feature": "State Road 401",
+      "Latitude": 28.41882,
+      "Longitude": -80.6108857,
+      "Distance_km": 16.401,
+      "Source": "https://www.openstreetmap.org/way/1227702825",
+      "Qualification": "Selected point on the named state highway; not a claim of the globally nearest highway or a driving distance."
+    },
+    {
+      "Feature": "Cape Canaveral town center",
+      "Latitude": 28.3881442,
+      "Longitude": -80.6056464,
+      "Distance_km": 19.674,
+      "Source": "https://www.openstreetmap.org/relation/1216610",
+      "Qualification": "Nominatim representative point for the administrative town; distance to this center, not to the town boundary and not proof that it is the nearest settlement."
+    }
+  ],
+  "checks": [
+    "Each source site has one coordinate pair",
+    "56 individually color-coded launch markers",
+    "Haversine zero-distance identity and symmetry",
+    "Map HTML contains Leaflet initialization and OpenStreetMap layer references"
+  ],
+  "limitations": [
+    "Map/browser screenshots not captured because renderer binary download returned HTTP403.",
+    "Internet required for Leaflet scripts, tiles and marker assets.",
+    "Nearby features are selected mapped points, not global nearest; highway is SR401, separate from private local parkway.",
+    "Course coordinates are approximate; present-day map geometry is not a reconstruction of every historical launch date."
+  ]
+}

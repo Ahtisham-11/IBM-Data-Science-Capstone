@@ -1,0 +1,230 @@
+{
+  "task_1": [
+    {
+      "Launch_Site": "CCAFS LC-40"
+    },
+    {
+      "Launch_Site": "CCAFS SLC-40"
+    },
+    {
+      "Launch_Site": "KSC LC-39A"
+    },
+    {
+      "Launch_Site": "VAFB SLC-4E"
+    }
+  ],
+  "task_2": [
+    {
+      "Date": "2010-06-04",
+      "Time (UTC)": "18:45:00",
+      "Booster_Version": "F9 v1.0  B0003",
+      "Launch_Site": "CCAFS LC-40",
+      "Payload": "Dragon Spacecraft Qualification Unit",
+      "PAYLOAD_MASS__KG_": 0,
+      "Orbit": "LEO",
+      "Customer": "SpaceX",
+      "Mission_Outcome": "Success",
+      "Landing_Outcome": "Failure (parachute)"
+    },
+    {
+      "Date": "2010-12-08",
+      "Time (UTC)": "15:43:00",
+      "Booster_Version": "F9 v1.0  B0004",
+      "Launch_Site": "CCAFS LC-40",
+      "Payload": "Dragon demo flight C1, two CubeSats, barrel of Brouere cheese",
+      "PAYLOAD_MASS__KG_": 0,
+      "Orbit": "LEO (ISS)",
+      "Customer": "NASA (COTS) NRO",
+      "Mission_Outcome": "Success",
+      "Landing_Outcome": "Failure (parachute)"
+    },
+    {
+      "Date": "2012-05-22",
+      "Time (UTC)": "7:44:00",
+      "Booster_Version": "F9 v1.0  B0005",
+      "Launch_Site": "CCAFS LC-40",
+      "Payload": "Dragon demo flight C2",
+      "PAYLOAD_MASS__KG_": 525,
+      "Orbit": "LEO (ISS)",
+      "Customer": "NASA (COTS)",
+      "Mission_Outcome": "Success",
+      "Landing_Outcome": "No attempt"
+    },
+    {
+      "Date": "2012-10-08",
+      "Time (UTC)": "0:35:00",
+      "Booster_Version": "F9 v1.0  B0006",
+      "Launch_Site": "CCAFS LC-40",
+      "Payload": "SpaceX CRS-1",
+      "PAYLOAD_MASS__KG_": 500,
+      "Orbit": "LEO (ISS)",
+      "Customer": "NASA (CRS)",
+      "Mission_Outcome": "Success",
+      "Landing_Outcome": "No attempt"
+    },
+    {
+      "Date": "2013-03-01",
+      "Time (UTC)": "15:10:00",
+      "Booster_Version": "F9 v1.0  B0007",
+      "Launch_Site": "CCAFS LC-40",
+      "Payload": "SpaceX CRS-2",
+      "PAYLOAD_MASS__KG_": 677,
+      "Orbit": "LEO (ISS)",
+      "Customer": "NASA (CRS)",
+      "Mission_Outcome": "Success",
+      "Landing_Outcome": "No attempt"
+    }
+  ],
+  "task_3": [
+    {
+      "Total_Payload_Mass_kg": 45596
+    }
+  ],
+  "task_4": [
+    {
+      "Average_Payload_Mass_kg": 2928.4,
+      "Record_Count": 5
+    }
+  ],
+  "task_5": [
+    {
+      "First_Successful_Ground_Landing": "2015-12-22"
+    }
+  ],
+  "task_6": [
+    {
+      "Booster_Version": "F9 FT  B1021.2"
+    },
+    {
+      "Booster_Version": "F9 FT  B1031.2"
+    },
+    {
+      "Booster_Version": "F9 FT B1022"
+    },
+    {
+      "Booster_Version": "F9 FT B1026"
+    }
+  ],
+  "task_7": [
+    {
+      "Outcome_Group": "Success-labelled",
+      "Mission_Count": 100
+    },
+    {
+      "Outcome_Group": "Failure-labelled",
+      "Mission_Count": 1
+    }
+  ],
+  "task_8": [
+    {
+      "Booster_Version": "F9 B5 B1048.4",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1048.5",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1049.4",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1049.5",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1049.7",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1051.3",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1051.4",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1051.6",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1056.4",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1058.3",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1060.2",
+      "Payload_Mass_kg": 15600
+    },
+    {
+      "Booster_Version": "F9 B5 B1060.3",
+      "Payload_Mass_kg": 15600
+    }
+  ],
+  "task_9": [
+    {
+      "Month_Name": "January",
+      "Landing_Outcome": "Failure (drone ship)",
+      "Booster_Version": "F9 v1.1 B1012",
+      "Launch_Site": "CCAFS LC-40"
+    },
+    {
+      "Month_Name": "April",
+      "Landing_Outcome": "Failure (drone ship)",
+      "Booster_Version": "F9 v1.1 B1015",
+      "Launch_Site": "CCAFS LC-40"
+    }
+  ],
+  "task_10": [
+    {
+      "Landing_Outcome": "No attempt",
+      "Outcome_Count": 10
+    },
+    {
+      "Landing_Outcome": "Failure (drone ship)",
+      "Outcome_Count": 5
+    },
+    {
+      "Landing_Outcome": "Success (drone ship)",
+      "Outcome_Count": 5
+    },
+    {
+      "Landing_Outcome": "Controlled (ocean)",
+      "Outcome_Count": 3
+    },
+    {
+      "Landing_Outcome": "Success (ground pad)",
+      "Outcome_Count": 3
+    },
+    {
+      "Landing_Outcome": "Failure (parachute)",
+      "Outcome_Count": 2
+    },
+    {
+      "Landing_Outcome": "Uncontrolled (ocean)",
+      "Outcome_Count": 2
+    },
+    {
+      "Landing_Outcome": "Precluded (drone ship)",
+      "Outcome_Count": 1
+    }
+  ],
+  "mission_outcome_detail": [
+    {
+      "Mission_Outcome": "Success",
+      "Mission_Count": 99
+    },
+    {
+      "Mission_Outcome": "Failure (in flight)",
+      "Mission_Count": 1
+    },
+    {
+      "Mission_Outcome": "Success (payload status unclear)",
+      "Mission_Count": 1
+    }
+  ]
+}

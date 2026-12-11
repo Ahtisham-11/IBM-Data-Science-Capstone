@@ -1,0 +1,38 @@
+{
+  "rubric_items": 15,
+  "template_slides": 47,
+  "notebook_executed_code_cells": {
+    "SpaceX-Machine-Learning-Prediction-Part-5-v1.ipynb": 35,
+    "jupyter-labs-eda-dataviz-v2.ipynb": 15,
+    "jupyter-labs-eda-sql-coursera_sqllite.ipynb": 22,
+    "jupyter-labs-spacex-data-collection-api-v2.ipynb": 29,
+    "jupyter-labs-webscraping.ipynb": 15,
+    "lab-jupyter-launch-site-location-v2.ipynb": 24,
+    "labs-jupyter-spacex-Data wrangling-v2.ipynb": 16
+  },
+  "total_executed_cells": 156,
+  "schema": "All seven valid nbformat 4.5",
+  "stored_errors": 0,
+  "python_execution": "Captured sequential Python cell execution. Real Jupyter TCP and IPC kernel tests were blocked by socket permissions. The SQL extension checkpoint also ran in-process.",
+  "scrape_rows": 121,
+  "scrape_rows_with_exact_mass": 108,
+  "scrape_rows_without_exact_mass": 13,
+  "matched_api_shape": [
+    90,
+    17
+  ],
+  "matched_wrangled_shape": [
+    90,
+    18
+  ],
+  "successful_course_labels": 60,
+  "dash_scatter_callback_cases": 30,
+  "dash_pie_cases": 5,
+  "github_check": "Public GitHub repository contents endpoint returned This repository is empty. No upload performed.",
+  "missing": [
+    "Live browser map/dashboard screenshots",
+    "Published repository file links",
+    "Completed template presentation and exported final PDF"
+  ],
+  "archive_note": "ZIP integrity and byte-for-byte input comparison verified after creation."
+}

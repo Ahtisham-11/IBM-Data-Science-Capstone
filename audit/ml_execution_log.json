@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "method": "direct sequential Python cell execution with captured stdout/stderr and Matplotlib outputs",
+    "jupyter_kernel_verified": false,
+    "kernel_limitation": "Jupyter/ipykernel could not bind ZMQ socket: Operation not permitted (IPC transport also denied).",
+    "elapsed_seconds": 11.845,
+    "code_cells_executed": 35
+  },
+  "cells": [
+    {
+      "cell_index": 14,
+      "execution_count": 1,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 16,
+      "execution_count": 2,
+      "seconds": 0.959,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 18,
+      "execution_count": 3,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 21,
+      "execution_count": 4,
+      "seconds": 0.003,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 22,
+      "execution_count": 5,
+      "seconds": 0.01,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 23,
+      "execution_count": 6,
+      "seconds": 0.008,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 24,
+      "execution_count": 7,
+      "seconds": 0.036,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 27,
+      "execution_count": 8,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 30,
+      "execution_count": 9,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 35,
+      "execution_count": 10,
+      "seconds": 0.002,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 37,
+      "execution_count": 11,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 40,
+      "execution_count": 12,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 41,
+      "execution_count": 13,
+      "seconds": 1.175,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 43,
+      "execution_count": 14,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 46,
+      "execution_count": 15,
+      "seconds": 0.002,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 48,
+      "execution_count": 16,
+      "seconds": 0.204,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 52,
+      "execution_count": 17,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 53,
+      "execution_count": 18,
+      "seconds": 1.7,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 54,
+      "execution_count": 19,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 57,
+      "execution_count": 20,
+      "seconds": 0.002,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 59,
+      "execution_count": 21,
+      "seconds": 0.112,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 62,
+      "execution_count": 22,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 63,
+      "execution_count": 23,
+      "seconds": 5.298,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 64,
+      "execution_count": 24,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 67,
+      "execution_count": 25,
+      "seconds": 0.002,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 69,
+      "execution_count": 26,
+      "seconds": 0.112,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 72,
+      "execution_count": 27,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 73,
+      "execution_count": 28,
+      "seconds": 1.603,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 74,
+      "execution_count": 29,
+      "seconds": 0.0,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 77,
+      "execution_count": 30,
+      "seconds": 0.012,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 79,
+      "execution_count": 31,
+      "seconds": 0.111,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 82,
+      "execution_count": 32,
+      "seconds": 0.013,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 83,
+      "execution_count": 33,
+      "seconds": 0.222,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 84,
+      "execution_count": 34,
+      "seconds": 0.115,
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "cell_index": 86,
+      "execution_count": 35,
+      "seconds": 0.016,
+      "stderr": "",
+      "status": "passed"
+    }
+  ]
+}

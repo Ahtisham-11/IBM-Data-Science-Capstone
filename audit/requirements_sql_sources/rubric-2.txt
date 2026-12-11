@@ -1,0 +1,27 @@
+1.42: Completed all required EDA with SQL result slides, covering launch sites, payloads, success rates, rankings, and
+time analysis. (1 point)
+
+4.13: Complete the Folium map slides with launch site markers, launch records, and proximity analysis. (1 point)
+4.14: Complete the Plotly Dash slides with success pie charts and payload versus launch outcome scatter plots. (1
+point)
+
+1.15: Complete the Predictive Analysis slides with multiple models, evaluation results, confusion matrix, best model
+explanation, and a clear conclusion with creative and innovative insights. (1 point)
+
+Assignment Restrictions
+
+‘The following restrictions are enabled for this assignment:
+
+Pasting Disabled
+
+‘You cannot copy text during this assignment ‘You cannot paste content into answer fields
+
+X Copying Disabled |
+
+Printing Disabled
+
+Print functional is isabled fortis assignment
+
+Right Click Disabled
+Right-click context menu is disabled
+

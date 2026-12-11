@@ -1,0 +1,347 @@
+{
+  "feature_source": "data/dataset_part_3.csv",
+  "label_source": "data/dataset_part_2.csv",
+  "rows": 90,
+  "feature_count": 83,
+  "test_size": 0.2,
+  "split_random_state": 2,
+  "cv": {
+    "kind": "StratifiedKFold",
+    "folds": 10,
+    "shuffle": false,
+    "scoring": "accuracy"
+  },
+  "train_index": [
+    30,
+    27,
+    44,
+    35,
+    57,
+    1,
+    18,
+    24,
+    53,
+    29,
+    64,
+    6,
+    5,
+    85,
+    70,
+    10,
+    59,
+    61,
+    89,
+    68,
+    32,
+    19,
+    56,
+    78,
+    9,
+    86,
+    17,
+    69,
+    54,
+    41,
+    55,
+    45,
+    66,
+    8,
+    60,
+    73,
+    80,
+    88,
+    26,
+    71,
+    50,
+    12,
+    65,
+    52,
+    16,
+    2,
+    76,
+    46,
+    58,
+    33,
+    38,
+    51,
+    42,
+    4,
+    67,
+    39,
+    37,
+    20,
+    31,
+    63,
+    47,
+    83,
+    49,
+    34,
+    7,
+    75,
+    82,
+    43,
+    22,
+    72,
+    15,
+    40
+  ],
+  "test_index": [
+    48,
+    77,
+    81,
+    79,
+    36,
+    84,
+    62,
+    14,
+    74,
+    0,
+    3,
+    13,
+    21,
+    87,
+    25,
+    28,
+    11,
+    23
+  ],
+  "test_labels": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+  ],
+  "models": {
+    "Logistic regression": {
+      "best_params": {
+        "model__C": 0.01,
+        "model__solver": "lbfgs"
+      },
+      "candidate_count": 3,
+      "cv_mean_accuracy": 0.8464285714285713,
+      "cv_fold_sd": 0.09589801130069679,
+      "test_accuracy": 0.8333333333333334,
+      "test_correct": 15,
+      "confusion_matrix": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "predictions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "SVM": {
+      "best_params": {
+        "model__C": 0.03162277660168379,
+        "model__gamma": 0.001,
+        "model__kernel": "linear"
+      },
+      "candidate_count": 100,
+      "cv_mean_accuracy": 0.8214285714285714,
+      "cv_fold_sd": 0.10133043542222218,
+      "test_accuracy": 0.8333333333333334,
+      "test_correct": 15,
+      "confusion_matrix": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "predictions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "Decision tree": {
+      "best_params": {
+        "model__criterion": "gini",
+        "model__max_depth": 8,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 10,
+        "model__splitter": "best"
+      },
+      "candidate_count": 324,
+      "cv_mean_accuracy": 0.8767857142857143,
+      "cv_fold_sd": 0.10547813875444542,
+      "test_accuracy": 0.8333333333333334,
+      "test_correct": 15,
+      "confusion_matrix": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "predictions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "KNN": {
+      "best_params": {
+        "model__algorithm": "auto",
+        "model__n_neighbors": 10,
+        "model__p": 1
+      },
+      "candidate_count": 80,
+      "cv_mean_accuracy": 0.8482142857142858,
+      "cv_fold_sd": 0.12455277137479863,
+      "test_accuracy": 0.8333333333333334,
+      "test_correct": 15,
+      "confusion_matrix": [
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "predictions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "selected_by_cv": "Decision tree",
+  "highest_test_models": [
+    "Logistic regression",
+    "SVM",
+    "Decision tree",
+    "KNN"
+  ],
+  "baseline_test_accuracy": 0.6666666666666666,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2"
+  },
+  "source_sha256": {
+    "dataset_part_2.csv": "176e74024eb330504fc392a2784dc0b25a605f5748d2f7df6d490f073c08edeb",
+    "dataset_part_3.csv": "cd88834e78fd23cca1500590092d91a9f29b5e5be1a9367f0c27ba48e2607f4c"
+  },
+  "checks": {
+    "labels_aligned_with_reconstructed_features": true,
+    "train_test_indices_disjoint": true,
+    "train_test_rows": [
+      72,
+      18
+    ],
+    "finite_numeric_features": true,
+    "class_order": [
+      0,
+      1
+    ],
+    "final_refit_scalers_fit_72_training_rows": true,
+    "first_fold_scaler_training_rows": 64,
+    "first_fold_validation_rows": 8,
+    "fold_scaler_matches_only_fold_training_means": true,
+    "all_cv_candidates_finite": true,
+    "confusion_matrix_trace_matches_correct_count": true
+  },
+  "limitations": [
+    "Small 18-row test sample",
+    "Random-split retrospective course benchmark",
+    "Source snapshot was pre-imputed/encoded",
+    "Prediction-time feature availability not established",
+    "Class 1 includes successful ocean landings, not necessarily recovered boosters"
+  ]
+}

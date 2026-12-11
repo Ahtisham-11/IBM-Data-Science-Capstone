@@ -1,0 +1,71 @@
+@) Final Assignment-Data Science Capstone G English »
+
+Final Assignment-Data Science Capstone
+
+Latest attempt: No attempts yet See all attempts
+
+About this assignment
+Assignment type Time Limit Estimated Time Assignment attempts Passing Grade
+Graded Unlimited 10 minutes Unlimited 70%
+
+In this final Applied Data Science Capstone assignment by IBM, you will demonstrate your ability to apply data science
+techniques to real-world problems by analyzing data, building models, creating meaningful visualizations, and
+‘communicating insights through a professional presentation. This assignment evaluates how effectively you have
+understood and applied the skills developed throughout the course, including data collection, data wrangling,
+exploratory data analysis, machine learning, data visualization
+
+You will design a comprehensive presentation that integrates visual elements such as charts, maps, dashboards, and
+analytical summaries. Your work should clearly communicate insights related to the problem domain, data patterns,
+model performance, and key findings derived from the dataset.
+
+By completing the Applied Data Science Capstone Project, you will demonstrate both technical proficiency and the
+ability to translate data-driven results into actionable insights for real-world decision-making scenarios. Completing this
+assignment validates your readiness to apply data science skills in professional environments.
+
+Your submission will be auto-graded by Al using a tool called Mark
+
+Instructions
+
+Before starting the assignment, ensure that all questions in the associated labs are completed. You should also
+‘complete the associated labs and PDF from the previous section, Exercise: Preparing Your Presentation, and fil in
+the Data Science Capstone Project Report. Once completed, convert the final document to PDF format
+
+When you're ready, select “Begin”
+The final project includes file upload questions.
+
+After completing all questions, click “Submit assignment” to finalize your submission. Finally, review the feedback
+carefully to understand your performance and areas for improvement.
+
+Grading Criteria
+
+The final assignment consists of 1 question worth 15 points. You will be evaluated based on the completeness,
+accuracy, clarity, and presentation quality of your submission.
+
+Question 1: Upload the final PDF named Data Science Capstone Project Report (15 points)
+
+4.4: Upload the GitHub URL of the project. (1 point)
+
+1.2: Upload the completed presentation slides in PDF format. (1 point)
+
+1.3: The Executive Summary slide clearly summarize the methods used and the key results. (1 point)
+
+1.4: The Introduction slide explains the project background and clearly states the problem. (1 point)
+
+1.8: The Data Collection - SpaceX API slide shows API calls using flowcharts or key phrases and includes the GitHub
+URL (1 point)
+
+1.6: The Data Collection — Web Scraping slide explains the scraping process using flowcharts or key phrases and
+includes the GitHub URL. (1 point)
+
+17. The Data Wrangling Methodology slide explains data cleaning and processing and includes the GitHub URL. (1 p
+po
+
+1.8: The EDA with Data Visualization slide summarizes the charts used, explains their purpose, and includes the GitHub
+URL.(1 point)
+
+1.9: The EDA with SQL slide summarizes the SQL queries performed and includes the GitHub URL. (1 point)
+
+4.40: The Interactive Visual Analytics slide summarizes the Folium map and Plotly Dash app and includes the GitHub
+URLs. (1 point)
+
+4.14: Complete all required EDA visualization result slides, including scatter plots, bar charts, and yearly trends. (1

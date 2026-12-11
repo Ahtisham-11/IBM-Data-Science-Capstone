@@ -1,0 +1,346 @@
+{
+  "dash_version": "4.5.2",
+  "plotly_version": "7.2.0",
+  "folium_version": "1.0.0",
+  "row_count": 56,
+  "success_count": 24,
+  "site_counts": [
+    {
+      "Launch Site": "CCAFS LC-40",
+      "sum": 7,
+      "count": 26,
+      "mean": 0.2692307692307692
+    },
+    {
+      "Launch Site": "CCAFS SLC-40",
+      "sum": 3,
+      "count": 7,
+      "mean": 0.42857142857142855
+    },
+    {
+      "Launch Site": "KSC LC-39A",
+      "sum": 10,
+      "count": 13,
+      "mean": 0.7692307692307693
+    },
+    {
+      "Launch Site": "VAFB SLC-4E",
+      "sum": 4,
+      "count": 10,
+      "mean": 0.4
+    }
+  ],
+  "callback_http_cases": [
+    {
+      "site": "ALL",
+      "payload_range": [
+        0,
+        10000
+      ],
+      "expected_records": 56,
+      "figure_records": 56,
+      "http_status": 200
+    },
+    {
+      "site": "ALL",
+      "payload_range": [
+        2000,
+        6000
+      ],
+      "expected_records": 34,
+      "figure_records": 34,
+      "http_status": 200
+    },
+    {
+      "site": "ALL",
+      "payload_range": [
+        6000,
+        7000
+      ],
+      "expected_records": 4,
+      "figure_records": 4,
+      "http_status": 200
+    },
+    {
+      "site": "ALL",
+      "payload_range": [
+        7000,
+        8000
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "ALL",
+      "payload_range": [
+        0,
+        0
+      ],
+      "expected_records": 2,
+      "figure_records": 2,
+      "http_status": 200
+    },
+    {
+      "site": "ALL",
+      "payload_range": [
+        9600,
+        9600
+      ],
+      "expected_records": 5,
+      "figure_records": 5,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS LC-40",
+      "payload_range": [
+        0,
+        10000
+      ],
+      "expected_records": 26,
+      "figure_records": 26,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS LC-40",
+      "payload_range": [
+        2000,
+        6000
+      ],
+      "expected_records": 17,
+      "figure_records": 17,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS LC-40",
+      "payload_range": [
+        6000,
+        7000
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS LC-40",
+      "payload_range": [
+        7000,
+        8000
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS LC-40",
+      "payload_range": [
+        0,
+        0
+      ],
+      "expected_records": 2,
+      "figure_records": 2,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS LC-40",
+      "payload_range": [
+        9600,
+        9600
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS SLC-40",
+      "payload_range": [
+        0,
+        10000
+      ],
+      "expected_records": 7,
+      "figure_records": 7,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS SLC-40",
+      "payload_range": [
+        2000,
+        6000
+      ],
+      "expected_records": 5,
+      "figure_records": 5,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS SLC-40",
+      "payload_range": [
+        6000,
+        7000
+      ],
+      "expected_records": 1,
+      "figure_records": 1,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS SLC-40",
+      "payload_range": [
+        7000,
+        8000
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS SLC-40",
+      "payload_range": [
+        0,
+        0
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "CCAFS SLC-40",
+      "payload_range": [
+        9600,
+        9600
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "KSC LC-39A",
+      "payload_range": [
+        0,
+        10000
+      ],
+      "expected_records": 13,
+      "figure_records": 13,
+      "http_status": 200
+    },
+    {
+      "site": "KSC LC-39A",
+      "payload_range": [
+        2000,
+        6000
+      ],
+      "expected_records": 11,
+      "figure_records": 11,
+      "http_status": 200
+    },
+    {
+      "site": "KSC LC-39A",
+      "payload_range": [
+        6000,
+        7000
+      ],
+      "expected_records": 2,
+      "figure_records": 2,
+      "http_status": 200
+    },
+    {
+      "site": "KSC LC-39A",
+      "payload_range": [
+        7000,
+        8000
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "KSC LC-39A",
+      "payload_range": [
+        0,
+        0
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "KSC LC-39A",
+      "payload_range": [
+        9600,
+        9600
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "VAFB SLC-4E",
+      "payload_range": [
+        0,
+        10000
+      ],
+      "expected_records": 10,
+      "figure_records": 10,
+      "http_status": 200
+    },
+    {
+      "site": "VAFB SLC-4E",
+      "payload_range": [
+        2000,
+        6000
+      ],
+      "expected_records": 1,
+      "figure_records": 1,
+      "http_status": 200
+    },
+    {
+      "site": "VAFB SLC-4E",
+      "payload_range": [
+        6000,
+        7000
+      ],
+      "expected_records": 1,
+      "figure_records": 1,
+      "http_status": 200
+    },
+    {
+      "site": "VAFB SLC-4E",
+      "payload_range": [
+        7000,
+        8000
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "VAFB SLC-4E",
+      "payload_range": [
+        0,
+        0
+      ],
+      "expected_records": 0,
+      "figure_records": 0,
+      "http_status": 200
+    },
+    {
+      "site": "VAFB SLC-4E",
+      "payload_range": [
+        9600,
+        9600
+      ],
+      "expected_records": 5,
+      "figure_records": 5,
+      "http_status": 200
+    }
+  ],
+  "pie_callback_http_cases": 5,
+  "routes_http_200": [
+    "/",
+    "/_dash-layout",
+    "/_dash-dependencies"
+  ],
+  "browser_ui_test": "not run - browser binary missing; download denied HTTP403",
+  "notes": [
+    "Flask test client exercises actual Dash callback HTTP dispatch without opening a socket.",
+    "Standalone Plotly HTML charts are not screenshots of the Dash application."
+  ]
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "slide": 1,
+    "text": "<Name>\n<Date>"
+  },
+  {
+    "slide": 2,
+    "text": "2\nExecutive Summary\nIntroduction\nMethodology\nResults\nConclusion\nAppendix\nOutline"
+  },
+  {
+    "slide": 3,
+    "text": "3\nSummary of methodologies\nSummary of all results\nExecutive Summary"
+  },
+  {
+    "slide": 4,
+    "text": "4\nIntroduction\nProject background and context\nProblems you want to find answers"
+  },
+  {
+    "slide": 5,
+    "text": "5\nSection 1"
+  },
+  {
+    "slide": 6,
+    "text": "6\nExecutive Summary\nData collection methodology:\nDescribe how data was collected\u00a0\nPerform data\u00a0wrangling\nDescribe how data was processed\nPerform exploratory data analysis (EDA) using visualization and\u00a0SQL\nPerform interactive visual analytics using Folium and\u00a0Plotly\u00a0Dash\nPerform predictive analysis using classification models\nHow to build, tune, evaluate classification models\n\n\n\n\n\nMethodology"
+  },
+  {
+    "slide": 7,
+    "text": "7\nDescribe how data sets were collected. \nYou need to present your data collection process use key phrases and flowcharts\n\nData Collection"
+  },
+  {
+    "slide": 8,
+    "text": "8\n\n\n\n\nPlace your flowchart of SpaceX API calls here\nPresent your data collection with SpaceX REST calls using key phrases and flowcharts\n\nAdd the GitHub URL of the completed SpaceX API calls notebook (must include completed code cell and outcome cell), as an external reference and peer-review purpose\n\n\nData Collection \u2013 SpaceX API"
+  },
+  {
+    "slide": 9,
+    "text": "9\nPresent your web scraping process using key phrases and flowcharts\n\nAdd the GitHub URL of the completed web scraping notebook, as an external reference and peer-review purpose\n\nData Collection - Scraping\n\n\n\n\nPlace your flowchart of web scraping here"
+  },
+  {
+    "slide": 10,
+    "text": "10\nDescribe how data were processed\nYou need to present your data wrangling process using key phrases and flowcharts\nAdd the GitHub URL of your completed data wrangling related notebooks, as an external reference and peer-review purpose\n\n\n\nData Wrangling"
+  },
+  {
+    "slide": 11,
+    "text": "11\nSummarize what charts were plotted and why you used those charts\nAdd the GitHub URL of your completed EDA with data visualization notebook, as an external reference and peer-review purpose\n\nEDA with Data Visualization"
+  },
+  {
+    "slide": 12,
+    "text": "12\nUsing bullet point format, summarize the SQL queries you performed\nAdd the GitHub URL of your completed EDA with SQL notebook, as an external reference and peer-review purpose\n\n\n\nEDA with\u00a0SQL"
+  },
+  {
+    "slide": 13,
+    "text": "13\nSummarize what map objects such as markers, circles, lines, etc. you created and added to a folium map\nExplain why you added those objects\nAdd the GitHub URL of your completed interactive map with Folium map, as an external reference and peer-review purpose\n\n\nBuild an Interactive Map with Folium"
+  },
+  {
+    "slide": 14,
+    "text": "14\nSummarize what plots/graphs and interactions you have added to a dashboard\nExplain why you added those plots and interactions\nAdd the GitHub URL of your completed Plotly Dash lab, as an external reference and peer-review purpose\n\nBuild a Dashboard with Plotly Dash"
+  },
+  {
+    "slide": 15,
+    "text": "15\nSummarize how you built, evaluated, improved, and found the best performing classification model\nYou need present your model development process using key phrases and flowchart\nAdd the GitHub URL of your completed predictive analysis lab, as an external reference and peer-review purpose\n\nPredictive Analysis (Classification)"
+  },
+  {
+    "slide": 16,
+    "text": "Exploratory data analysis results\nInteractive analytics demo in screenshots\nPredictive analysis results\n\n\n16\nResults"
+  },
+  {
+    "slide": 17,
+    "text": "Section 2"
+  },
+  {
+    "slide": 18,
+    "text": "18\nShow a scatter plot of\u00a0Flight Number vs. Launch Site\n\nShow the screenshot of the scatter plot with explanations\nFlight Number vs. Launch\u00a0Site"
+  },
+  {
+    "slide": 19,
+    "text": "19\nShow a scatter plot of\u00a0Payload vs. Launch Site\n\nShow the screenshot of the scatter plot with explanations\nPayload vs. Launch Site"
+  },
+  {
+    "slide": 20,
+    "text": "20\nShow a bar chart for the success rate of each orbit type\n\nShow the screenshot of the scatter plot with explanations\nSuccess Rate vs. Orbit Type"
+  },
+  {
+    "slide": 21,
+    "text": "21\nShow a scatter point of Flight number vs. Orbit type\n\nShow the screenshot of the scatter plot with explanations\nFlight Number vs. Orbit Type"
+  },
+  {
+    "slide": 22,
+    "text": "22\nShow a scatter point of payload vs. orbit type\n\nShow the screenshot of the scatter plot with explanations\nPayload vs. Orbit\u00a0Type"
+  },
+  {
+    "slide": 23,
+    "text": "23\nShow a line chart of yearly average success rate\n\nShow the screenshot of the scatter plot with explanations\nLaunch Success Yearly Trend"
+  },
+  {
+    "slide": 24,
+    "text": "24\nFind the names of the unique launch sites\nPresent your query result with a short explanation here\nAll Launch Site Names"
+  },
+  {
+    "slide": 25,
+    "text": "25\nFind 5 records where launch sites begin with `CCA`\nPresent your query result with a short explanation here\nLaunch Site Names Begin with 'CCA'"
+  },
+  {
+    "slide": 26,
+    "text": "26\nCalculate the total payload carried by boosters from NASA\nPresent your query result with a short explanation here\nTotal Payload Mass"
+  },
+  {
+    "slide": 27,
+    "text": "27\nCalculate the average payload mass carried by booster version F9 v1.1\nPresent your query result with a short explanation here\nAverage Payload Mass by F9 v1.1"
+  },
+  {
+    "slide": 28,
+    "text": "28\nFind the dates of the first successful landing outcome on ground pad\nPresent your query result with a short explanation here\nFirst Successful Ground Landing Date"
+  },
+  {
+    "slide": 29,
+    "text": "29\nList the names of boosters which have successfully landed on drone ship and had payload mass greater than 4000 but less than 6000\n\nPresent your query result with a short explanation here\nSuccessful Drone Ship Landing with Payload between 4000 and 6000"
+  },
+  {
+    "slide": 30,
+    "text": "30\nCalculate the total number of successful and failure mission outcomes\nPresent your query result with a short explanation here\nTotal Number of Successful and Failure\u00a0Mission Outcomes"
+  },
+  {
+    "slide": 31,
+    "text": "31\nList the names of the booster which have carried the maximum payload mass\nPresent your query result with a short explanation here\nBoosters Carried Maximum\u00a0Payload"
+  },
+  {
+    "slide": 32,
+    "text": "32\nList the failed\u00a0landing_outcomes in drone ship, their booster versions, and\u00a0launch site names for in year 2015\n\nPresent your query result with a short explanation here\n2015 Launch Records"
+  },
+  {
+    "slide": 33,
+    "text": "33\nRank the count of landing outcomes (such as Failure (drone ship) or Success (ground pad)) between the date 2010-06-04 and 2017-03-20, in descending order\n\nPresent your query result with a short explanation here\nRank Landing Outcomes Between 2010-06-04 and 2017-03-20"
+  },
+  {
+    "slide": 34,
+    "text": "Section 3"
+  },
+  {
+    "slide": 35,
+    "text": "35\nReplace <Folium map screenshot 1> title with an appropriate title\n\nExplore the generated folium map and make a proper screenshot to include all launch sites\u2019 location markers on a global map\n\nExplain the important elements and findings on the screenshot\n\n<Folium Map Screenshot 1>"
+  },
+  {
+    "slide": 36,
+    "text": "36\nReplace <Folium map screenshot 2> title with an appropriate title\n\nExplore the folium map and make a proper screenshot to show the color-labeled launch outcomes on the map\n\nExplain the important elements and findings on the screenshot\n\n<Folium Map Screenshot 2>"
+  },
+  {
+    "slide": 37,
+    "text": "37\nReplace <Folium map screenshot 3> title with an appropriate title\n\nExplore the generated folium map and show the screenshot of a selected launch site to its proximities such as railway, highway, coastline, with distance calculated and displayed\n\nExplain the important elements and findings on the screenshot\n\n<Folium Map Screenshot 3>"
+  },
+  {
+    "slide": 38,
+    "text": "Section 4"
+  },
+  {
+    "slide": 39,
+    "text": "39\nReplace <Dashboard screenshot 1> title with an appropriate title\n\nShow the screenshot of launch success count for all sites, in a piechart\n\nExplain the important elements and findings on the screenshot\n\n<Dashboard Screenshot 1>"
+  },
+  {
+    "slide": 40,
+    "text": "40\nReplace <Dashboard screenshot 2> title with an appropriate title\n\nShow the screenshot of the piechart for the launch site with highest launch success ratio\n\nExplain the important elements and findings on the screenshot\n\n<Dashboard Screenshot 2>"
+  },
+  {
+    "slide": 41,
+    "text": "41\nReplace <Dashboard screenshot 3> title with an appropriate title\n\nShow screenshots of Payload vs. Launch Outcome scatter plot for all sites, with different payload selected in the range slider\n\nExplain the important elements and findings on the screenshot, such as which payload range or booster version have the largest success rate, etc.\n\n<Dashboard Screenshot 3>"
+  },
+  {
+    "slide": 42,
+    "text": "Section 5"
+  },
+  {
+    "slide": 43,
+    "text": "43\nVisualize the built model accuracy for all built classification models, in a bar chart\n\nFind which model has the highest classification accuracy\nClassification Accuracy"
+  },
+  {
+    "slide": 44,
+    "text": "44\nShow the confusion matrix of the best performing model with an explanation \nConfusion Matrix"
+  },
+  {
+    "slide": 45,
+    "text": "45\nPoint 1\nPoint 2\nPoint 3\nPoint 4\n\u2026\nConclusions"
+  },
+  {
+    "slide": 46,
+    "text": "46\nInclude any relevant assets like Python code snippets, SQL queries, charts, Notebook outputs, or data sets that you may have created during this project\nAppendix"
+  },
+  {
+    "slide": 47,
+    "text": ""
+  }
+]

@@ -1,0 +1,241 @@
+courserad ==
+
+Applied Data Science Capstone x
+
+Today's goal « 3/3 items
+
+Module 1 a
+Introduction
+
+Welcome
+
+} Course Introduction
+Reading + 3 min
+
+Capstone Introduction and Understanding the
+Datasets
+
+} Project Scenario and Overview
+Video + 3 min
+
+° Getting started with GitHub
+Ungraded Plugin + 15 min
+
+Collecting the Data
+
+) Data Collection Overview
+Video + 4 min
+
+Hands-on Lab: Complete the Data Collection
+
+@ Pita
+
+Ungraded App Item + 1h
+
+Hands-on Lab: Complete the Data Collection
+@ with Web scraping lab
+Ungraded App Item + 1h
+
+7) Check Points: Data Collection AP!
+Practice Assignment + Grade: 100%
+
+Graded Quiz: Data Collection API with
+
+Qo Webscraping
+Graded Assignment + Grade: 100%
+
+Data Wrangling
+
+} Data Wrangling Overview
+Video + 2 min
+
+} Hands-on Lab: Data Wrangling
+
+Ungraded App Item + 1h
+Module 2 A
+
+Exploratory Data Analysis (EDA)
+
+Exploratory Analysis Using SQL
+
+) Exploratory Data Analysis Overview
+Video + 2 min
+
+Hands-on Lab; Complete the EDA with SQL
+Ungraded App Item + 1h
+
+Practice Assignment + Grade: 100%
+
+Exploratory Data Analysis using SQL
+
+) Check Points: Exploratory Analysis Using SQL
+oe Graded Assignment + Grade: 100%
+
+Exploratory Analysis Using Pandas and Matplotlib
+
+) EDA with Visualization Lab
+Ungraded App Item + 1h
+
+Check Points: Complete the EDA with
+{v) Visualization
+Practice Assignment + Grade: 100%
+
+) Exploratory Data Analysis for Data Visualization
+Graded Assignment + Grade: 100%
+
+Module 3 a
+Interactive Visual Analytics and Dashboard
+
+) Interactive Visual Analytics and Dashboards
+Video + L min
+
+Hands-on Lab; Interactive Visual Analytics with
+{v) Folium lab
+Ungraded App Item + 1h
+
+Hands-on Lab: Build an Interactive Dashboard
+
+Check Points: interactive Visual Analytics and
+iv) Dashboard
+
+Practice Assignment + Grade: 100%
+
+Graded Quiz: Interactive Visual Analytics and
+iv) Dashboard
+
+Graded Assignment + Grade: 100%
+
+Module 4 a
+
+Predictive Analysis (Classification)
+
+7) Predictive Analysis Overview
+
+Video + Lmin
+
+Hands-on Lab: Complete the Machine Learning
+
+@ Prediction tab
+Ungraded App Item + 1h
+
+7) Check Points: Predictive Analysis
+
+Practice Assignment + Grade: 100%
+
+7) Graded Quiz: Predictive Analysisis
+
+Graded Assignment + Grade: 100%
+
+Module 5 a
+
+Present Your Data-Driven Insights
+
+How to Present Your Findings
+
+° Elements Of A Successful Data Findings Report
+
+Video + 4 min
+
+7) Reading: Structure Of A Report
+
+Ungraded Plugin + 15 min
+
+) Best Practices For Presenting Your Findings
+
+Video + 3 min
+
+(Optional) Hands-on Lab: Getting Started With
+@ PowerPoint For The Web
+Ungraded Plugin + 20 min
+
+r) (Optional) Hands-on Lab: Basics of PowerPoint
+
+Ungraded Plugin » 15 min
+
+(Optional) Hands-on Lab: Save your PowerPoint
+Qo Presentation as PDF
+Ungraded Plugin + 5 min
+
+Final Presentation
+
+r) Final Project Overview
+Ungraded Plugin + 15 min
+
+Reading: Final Project Submission Guidelines
+Qo and Deliverables
+Ungraded Plugin + 15 min
+
+Option 1: Al Graded - Final Project: Submission
+and Evaluation
+Graded App Item + Lh
+
+Option 2: Peer Graded - Final Project
+Submission and Evaluation
+Peer-graded Assignment + 1h
+
+Option 2: Peer Graded - Final Project
+Submission and Evaluation
+
+Review Your Peers
+
+Credits and Acknowledgments
+
+Congratulations and Next Steps
+
+Reading + 10 min
+
+Credits and Acknowledgments
+Reading + 2 min
+
+Copyrights and Trademarks
+Reading + 2 min
+
+Credits and Acknowledgments
+
+Congratulations and Next Steps
+Reading + 10 min
+
+Credits and Acknowledgments
+Reading + 2 min
+
+Copyrights and Trademarks
+Reading + 2 min
+
+Graded App Item
+
+Option 1: Al Graded - Final Project:
+Submission and Evaluation
+
+To launch the lab, check the box below indicating "! agree to use this app responsibly.", and then click on
+the "Launch App" button. This will open up the lab environment in a new browser tab.
+
+This assignment submission uses "Mark", an Al grading tool from IBM Skills Network. Upon clicking
+“Launch App," your username and email will be passed to IBM Skills Network and will only be used for
+communicating important information to enhance your learning experience, in accordance with IBM Skills
+
+Network privacy policy
+
+This course uses a third-party app, Option 1: Al Graded - Final Project: Submission and Evaluation, to
+enhance your learning experience. The app will reference basic information like your name, email, and
+Coursera ID.
+
+Coursera Honor Code
+
+By clicking Submit, you confirm this work is your own. Submitting work created with Al tools may result in
+course failure or account deactivation according to Coursera Honor Code policy.
+
+a |, Ahtisham, understand and agree.
+
+You must select the checkbox in order to submit the assignment
+
+Launch App
+
+FA Report an issue
+
+What to expect
+68 Due Dec 18, 11:59 PM PKT
+
+© Unlimited attempts
+© 60 min per attempt
+
+Go to next item >
