@@ -1,0 +1,6 @@
+Feature,Latitude,Longitude,Distance_km,Source,Qualification
+Atlantic coastline,28.564217478277158,-80.56812809513677,0.857,https://www.openstreetmap.org/way/22322002,"Approximate nearest point on this mapped coastline segment; current map, not a surveyed coastline."
+NASA Railroad branch,28.564743644959723,-80.58664361310043,0.975,https://www.openstreetmap.org/way/96332393,Selected mapped branch for an interpretable regional comparison; an anonymous spur lies closer to the approximate course site coordinate. Rail operation is not verified.
+Samuel C Phillips Parkway,28.563847168183663,-80.57085501783492,0.587,https://www.openstreetmap.org/way/136038500,"OSM tags this as a private, unclassified road; it is not being presented as a public highway."
+State Road 401,28.41882,-80.6108857,16.401,https://www.openstreetmap.org/way/1227702825,Selected point on the named state highway; not a claim of the globally nearest highway or a driving distance.
+Cape Canaveral town center,28.3881442,-80.6056464,19.674,https://www.openstreetmap.org/relation/1216610,"Nominatim representative point for the administrative town; distance to this center, not to the town boundary and not proof that it is the nearest settlement."

@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_146829efd24164619f91d7dafc47ab98 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+            
+        
+    <script src="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ardhi/Leaflet.MousePosition/src/L.Control.MousePosition.min.css"/>
+    
+            
+        
+    
+            
+        
+    
+            
+        
+    
+            
+        
+    
+            
+        
+</head>
+<body>
+    
+    
+<div style="position:fixed;bottom:25px;left:20px;z-index:9999;background:white;
+border:1px solid #777;padding:12px;font-size:14px;max-width:350px;">
+<b>SLC-40: selected nearby mapped features</b><br>
+Approximate straight-line distances from the course coordinate.<br>
+Not driving routes or a global nearest-feature search.<br>
+Map feature data &copy; OpenStreetMap contributors, ODbL 1.0.
+</div>
+    
+            <div class="folium-map" id="map_146829efd24164619f91d7dafc47ab98" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_146829efd24164619f91d7dafc47ab98 = L.map(
+                "map_146829efd24164619f91d7dafc47ab98",
+                {
+                    center: [28.56319718, -80.57682003],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_146829efd24164619f91d7dafc47ab98);
+
+            
+
+        
+    
+            var tile_layer_c80a484f37300d02e33a064ebf2103b5 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c80a484f37300d02e33a064ebf2103b5.addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            var marker_f516f8e3b5d372b1cfcd5f5148496d1c = L.marker(
+                [28.56319718, -80.57682003],
+                {
+}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            var icon_4ff11ac289c56109676eafa64ae4a167 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_f516f8e3b5d372b1cfcd5f5148496d1c.bindTooltip(
+                `<div>
+                     CCAFS SLC-40 (course coordinate)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_f516f8e3b5d372b1cfcd5f5148496d1c.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f516f8e3b5d372b1cfcd5f5148496d1c.setIcon(icon_4ff11ac289c56109676eafa64ae4a167);
+            
+    
+            var mouse_position_bf7e5fe83929bd9166aaafe2b6885cfe = new L.Control.MousePosition(
+                {
+  "position": "topright",
+  "separator": " : ",
+  "emptyString": "Unavailable",
+  "lngFirst": false,
+  "numDigits": 6,
+  "prefix": "Lat / Lon:",
+}
+            );
+            mouse_position_bf7e5fe83929bd9166aaafe2b6885cfe.options["latFormatter"] =
+                undefined;
+            mouse_position_bf7e5fe83929bd9166aaafe2b6885cfe.options["lngFormatter"] =
+                undefined;
+            map_146829efd24164619f91d7dafc47ab98.addControl(mouse_position_bf7e5fe83929bd9166aaafe2b6885cfe);
+        
+    
+            var marker_ccba8790806be72099c65b14f6c7b080 = L.marker(
+                [28.564217478277158, -80.56812809513677],
+                {
+}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            var icon_fb2886bd624b93ff42309db0fa037f30 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_644f45615d0f9aa069adfa14b6165b00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21ec12be053dd81c96268e166b7cc76e = $(`<div id="html_21ec12be053dd81c96268e166b7cc76e" style="width: 100.0%; height: 100.0%;">Approximate straight-line distance: 0.86 km<br><a href='https://www.openstreetmap.org/way/22322002' target='_blank'>OpenStreetMap source</a></div>`)[0];
+                popup_644f45615d0f9aa069adfa14b6165b00.setContent(html_21ec12be053dd81c96268e166b7cc76e);
+            
+        
+
+        marker_ccba8790806be72099c65b14f6c7b080.bindPopup(popup_644f45615d0f9aa069adfa14b6165b00)
+        ;
+
+        
+    
+    
+            marker_ccba8790806be72099c65b14f6c7b080.bindTooltip(
+                `<div>
+                     Selected mapped coastline: 0.86 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_ccba8790806be72099c65b14f6c7b080.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ccba8790806be72099c65b14f6c7b080.setIcon(icon_fb2886bd624b93ff42309db0fa037f30);
+            
+    
+            var poly_line_fe206c21ed9a224d8bcf3c421e897bb8 = L.polyline(
+                [[28.56319718, -80.57682003], [28.564217478277158, -80.56812809513677]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            poly_line_fe206c21ed9a224d8bcf3c421e897bb8.bindTooltip(
+                `<div>
+                     Coastline: 0.86 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_db9d7e20399be2271ace1c418557b91a = L.marker(
+                [28.564743644959723, -80.58664361310043],
+                {
+}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            var icon_d52303e1e285027f22852f0fbd30c2bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7e06f22f9b4a1ffb84f1a8363fb1cb1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a72445b918c73d553c7045cd4dbd31ff = $(`<div id="html_a72445b918c73d553c7045cd4dbd31ff" style="width: 100.0%; height: 100.0%;"><b>NASA Railroad branch</b><br>Approximate straight-line distance: 0.97 km<br>Selected mapped branch for an interpretable regional comparison; an anonymous spur lies closer to the approximate course site coordinate. Rail operation is not verified.<br><a href='https://www.openstreetmap.org/way/96332393' target='_blank'>OpenStreetMap source</a></div>`)[0];
+                popup_7e06f22f9b4a1ffb84f1a8363fb1cb1f.setContent(html_a72445b918c73d553c7045cd4dbd31ff);
+            
+        
+
+        marker_db9d7e20399be2271ace1c418557b91a.bindPopup(popup_7e06f22f9b4a1ffb84f1a8363fb1cb1f)
+        ;
+
+        
+    
+    
+            marker_db9d7e20399be2271ace1c418557b91a.bindTooltip(
+                `<div>
+                     NASA Railroad branch: 0.97 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_db9d7e20399be2271ace1c418557b91a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_db9d7e20399be2271ace1c418557b91a.setIcon(icon_d52303e1e285027f22852f0fbd30c2bd);
+            
+    
+            var poly_line_80c4db75c0015d93dd2112724b530d2b = L.polyline(
+                [[28.56319718, -80.57682003], [28.564743644959723, -80.58664361310043]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            poly_line_80c4db75c0015d93dd2112724b530d2b.bindTooltip(
+                `<div>
+                     NASA Railroad branch: 0.97 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_490b9d3aca3b9906c83eabee586f13a0 = L.marker(
+                [28.563847168183663, -80.57085501783492],
+                {
+}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            var icon_1f952230fab060f6c695e33ebd9fb5bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_429660ea7e4c328116852933edd85e68 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c082ba629557e93bebc45f50d9959f5 = $(`<div id="html_4c082ba629557e93bebc45f50d9959f5" style="width: 100.0%; height: 100.0%;"><b>Samuel C Phillips Parkway</b><br>Approximate straight-line distance: 0.59 km<br>OSM tags this as a private, unclassified road; it is not being presented as a public highway.<br><a href='https://www.openstreetmap.org/way/136038500' target='_blank'>OpenStreetMap source</a></div>`)[0];
+                popup_429660ea7e4c328116852933edd85e68.setContent(html_4c082ba629557e93bebc45f50d9959f5);
+            
+        
+
+        marker_490b9d3aca3b9906c83eabee586f13a0.bindPopup(popup_429660ea7e4c328116852933edd85e68)
+        ;
+
+        
+    
+    
+            marker_490b9d3aca3b9906c83eabee586f13a0.bindTooltip(
+                `<div>
+                     Samuel C Phillips Parkway: 0.59 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_490b9d3aca3b9906c83eabee586f13a0.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_490b9d3aca3b9906c83eabee586f13a0.setIcon(icon_1f952230fab060f6c695e33ebd9fb5bd);
+            
+    
+            var poly_line_a1f842f909f9d1603bf6142e3b462951 = L.polyline(
+                [[28.56319718, -80.57682003], [28.563847168183663, -80.57085501783492]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            poly_line_a1f842f909f9d1603bf6142e3b462951.bindTooltip(
+                `<div>
+                     Samuel C Phillips Parkway: 0.59 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_aa58ceac5415ba8701758c9fbc9adba8 = L.marker(
+                [28.41882, -80.6108857],
+                {
+}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            var icon_464b785a18d1d38410f04332223ab099 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eaf0a8d195ccb72d14a0f0ce20edcfbe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1edeab69b00f72420735fed8e3f5195c = $(`<div id="html_1edeab69b00f72420735fed8e3f5195c" style="width: 100.0%; height: 100.0%;"><b>State Road 401</b><br>Approximate straight-line distance: 16.40 km<br>Selected point on the named state highway; not a claim of the globally nearest highway or a driving distance.<br><a href='https://www.openstreetmap.org/way/1227702825' target='_blank'>OpenStreetMap source</a></div>`)[0];
+                popup_eaf0a8d195ccb72d14a0f0ce20edcfbe.setContent(html_1edeab69b00f72420735fed8e3f5195c);
+            
+        
+
+        marker_aa58ceac5415ba8701758c9fbc9adba8.bindPopup(popup_eaf0a8d195ccb72d14a0f0ce20edcfbe)
+        ;
+
+        
+    
+    
+            marker_aa58ceac5415ba8701758c9fbc9adba8.bindTooltip(
+                `<div>
+                     State Road 401: 16.40 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_aa58ceac5415ba8701758c9fbc9adba8.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_aa58ceac5415ba8701758c9fbc9adba8.setIcon(icon_464b785a18d1d38410f04332223ab099);
+            
+    
+            var poly_line_55ffad515628f2497fd34df07656a38d = L.polyline(
+                [[28.56319718, -80.57682003], [28.41882, -80.6108857]],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "darkred", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            poly_line_55ffad515628f2497fd34df07656a38d.bindTooltip(
+                `<div>
+                     State Road 401: 16.40 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_20cf9be630dc638af5f3a393839c6b0a = L.marker(
+                [28.3881442, -80.6056464],
+                {
+}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            var icon_33155ea1f02a06ba2bb32aa663932f98 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d625fc70940787267cd1af0a6a3e85a6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_142e46f79a375cf91f3640415e687b84 = $(`<div id="html_142e46f79a375cf91f3640415e687b84" style="width: 100.0%; height: 100.0%;"><b>Cape Canaveral town center</b><br>Approximate straight-line distance: 19.67 km<br>Nominatim representative point for the administrative town; distance to this center, not to the town boundary and not proof that it is the nearest settlement.<br><a href='https://www.openstreetmap.org/relation/1216610' target='_blank'>OpenStreetMap source</a></div>`)[0];
+                popup_d625fc70940787267cd1af0a6a3e85a6.setContent(html_142e46f79a375cf91f3640415e687b84);
+            
+        
+
+        marker_20cf9be630dc638af5f3a393839c6b0a.bindPopup(popup_d625fc70940787267cd1af0a6a3e85a6)
+        ;
+
+        
+    
+    
+            marker_20cf9be630dc638af5f3a393839c6b0a.bindTooltip(
+                `<div>
+                     Cape Canaveral town center: 19.67 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_20cf9be630dc638af5f3a393839c6b0a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_20cf9be630dc638af5f3a393839c6b0a.setIcon(icon_33155ea1f02a06ba2bb32aa663932f98);
+            
+    
+            var poly_line_8cb52ec68ff75bfc60d5be23434f3aab = L.polyline(
+                [[28.56319718, -80.57682003], [28.3881442, -80.6056464]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_146829efd24164619f91d7dafc47ab98);
+        
+    
+            poly_line_8cb52ec68ff75bfc60d5be23434f3aab.bindTooltip(
+                `<div>
+                     Cape Canaveral town center: 19.67 km
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            map_146829efd24164619f91d7dafc47ab98.fitBounds(
+                [[28.56319718, -80.57682003], [28.564217478277158, -80.56812809513677], [28.564743644959723, -80.58664361310043], [28.563847168183663, -80.57085501783492], [28.41882, -80.6108857], [28.3881442, -80.6056464]],
+                {"padding": [45, 45]}
+            );
+        
+</script>
+</html>

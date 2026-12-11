@@ -1,0 +1,608 @@
+{
+  "type": "FeatureCollection",
+  "attribution": "Map feature data \u00a9 OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+  "retrieved_date_local": "2026-12-11",
+  "source_requests": [
+    "https://www.openstreetmap.org/api/0.6/map?bbox=-80.63,28.53,-80.56,28.59",
+    "https://www.openstreetmap.org/api/0.6/map?bbox=-80.64,28.40,-80.59,28.43",
+    "https://nominatim.openstreetmap.org/search?city=Cape+Canaveral&state=Florida&country=United+States&format=jsonv2"
+  ],
+  "method": "For line features, nearest point on the selected way is approximated by projection to an equirectangular plane centered on the course site coordinate. The notebook calculates straight-line great-circle distances with haversine. These are selected nearby mapped features, not a global nearest-feature search. Original course site coordinate is retained.",
+  "course_site": {
+    "name": "CCAFS SLC-40",
+    "latitude": 28.563197,
+    "longitude": -80.57682
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Atlantic coastline",
+        "category": "coastline",
+        "point_lat": 28.564217478277158,
+        "point_lon": -80.56812809513677,
+        "source_url": "https://www.openstreetmap.org/way/22322002",
+        "osm_type": "way",
+        "osm_id": 22322002,
+        "osm_version": 7,
+        "osm_last_edit_utc": "2016-12-23T13:30:53Z",
+        "note": "Approximate nearest point on this mapped coastline segment; current map, not a surveyed coastline.",
+        "color": "blue",
+        "relevant_tags": {
+          "natural": "coastline"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -80.5672642,
+            28.5585414
+          ],
+          [
+            -80.5683199,
+            28.5654777
+          ],
+          [
+            -80.5693376,
+            28.5692557
+          ],
+          [
+            -80.5705833,
+            28.5729907
+          ],
+          [
+            -80.5723198,
+            28.577715
+          ],
+          [
+            -80.5737497,
+            28.5825378
+          ],
+          [
+            -80.5748072,
+            28.585535
+          ],
+          [
+            -80.5765667,
+            28.5880146
+          ],
+          [
+            -80.5789962,
+            28.5912319
+          ],
+          [
+            -80.5814333,
+            28.5940965
+          ],
+          [
+            -80.5825233,
+            28.5953927
+          ],
+          [
+            -80.5838451,
+            28.5967416
+          ],
+          [
+            -80.5850983,
+            28.598083
+          ],
+          [
+            -80.5859774,
+            28.5990477
+          ],
+          [
+            -80.5879908,
+            28.6012029
+          ],
+          [
+            -80.5896124,
+            28.6030691
+          ],
+          [
+            -80.5908167,
+            28.6043216
+          ],
+          [
+            -80.5912539,
+            28.6047764
+          ],
+          [
+            -80.5963803,
+            28.610648
+          ],
+          [
+            -80.5991693,
+            28.6138067
+          ],
+          [
+            -80.6006212,
+            28.6153667
+          ],
+          [
+            -80.6038954,
+            28.6191076
+          ],
+          [
+            -80.6070364,
+            28.6227392
+          ],
+          [
+            -80.6096716,
+            28.6257855
+          ],
+          [
+            -80.6105724,
+            28.6268445
+          ],
+          [
+            -80.6130091,
+            28.6297424
+          ],
+          [
+            -80.6137468,
+            28.6306885
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "NASA Railroad branch",
+        "category": "railway",
+        "point_lat": 28.564743644959723,
+        "point_lon": -80.58664361310043,
+        "source_url": "https://www.openstreetmap.org/way/96332393",
+        "osm_type": "way",
+        "osm_id": 96332393,
+        "osm_version": 12,
+        "osm_last_edit_utc": "2023-05-03T04:41:08Z",
+        "note": "Selected mapped branch for an interpretable regional comparison; an anonymous spur lies closer to the approximate course site coordinate. Rail operation is not verified.",
+        "color": "purple",
+        "relevant_tags": {
+          "operator": "NASA Railroad",
+          "railway": "rail",
+          "service": "spur"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -80.5902729,
+            28.5468766
+          ],
+          [
+            -80.5900545,
+            28.5479593
+          ],
+          [
+            -80.5894468,
+            28.5509725
+          ],
+          [
+            -80.5892678,
+            28.5518604
+          ],
+          [
+            -80.5888224,
+            28.5540687
+          ],
+          [
+            -80.5888099,
+            28.5541298
+          ],
+          [
+            -80.5852477,
+            28.571583
+          ],
+          [
+            -80.5846809,
+            28.5743598
+          ],
+          [
+            -80.58452,
+            28.5751468
+          ],
+          [
+            -80.5845001,
+            28.575244
+          ],
+          [
+            -80.5844765,
+            28.575321
+          ],
+          [
+            -80.584442,
+            28.5754515
+          ],
+          [
+            -80.5844322,
+            28.5754782
+          ],
+          [
+            -80.5843998,
+            28.5755662
+          ],
+          [
+            -80.5843457,
+            28.5756914
+          ],
+          [
+            -80.5842454,
+            28.5758942
+          ],
+          [
+            -80.5841808,
+            28.5760031
+          ],
+          [
+            -80.5841046,
+            28.5761275
+          ],
+          [
+            -80.5837767,
+            28.5765806
+          ],
+          [
+            -80.5837545,
+            28.5766208
+          ],
+          [
+            -80.5837044,
+            28.5767262
+          ],
+          [
+            -80.5836872,
+            28.5767656
+          ],
+          [
+            -80.5836621,
+            28.5768282
+          ],
+          [
+            -80.5836331,
+            28.576951
+          ],
+          [
+            -80.5836028,
+            28.5770716
+          ],
+          [
+            -80.5835764,
+            28.5772326
+          ],
+          [
+            -80.5835381,
+            28.5774366
+          ],
+          [
+            -80.583484,
+            28.5776776
+          ],
+          [
+            -80.583455,
+            28.5778155
+          ],
+          [
+            -80.5834431,
+            28.5779198
+          ],
+          [
+            -80.5834404,
+            28.5780149
+          ],
+          [
+            -80.5834506,
+            28.5783895
+          ],
+          [
+            -80.583456,
+            28.5787247
+          ],
+          [
+            -80.5834378,
+            28.5797716
+          ],
+          [
+            -80.5834347,
+            28.5801313
+          ],
+          [
+            -80.5834016,
+            28.5806299
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Samuel C Phillips Parkway",
+        "category": "local road",
+        "point_lat": 28.563847168183663,
+        "point_lon": -80.57085501783492,
+        "source_url": "https://www.openstreetmap.org/way/136038500",
+        "osm_type": "way",
+        "osm_id": 136038500,
+        "osm_version": 10,
+        "osm_last_edit_utc": "2022-09-28T23:30:06Z",
+        "note": "OSM tags this as a private, unclassified road; it is not being presented as a public highway.",
+        "color": "orange",
+        "relevant_tags": {
+          "access": "private",
+          "highway": "unclassified",
+          "name": "Samuel C Phillips Parkway"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -80.5683109,
+            28.5482134
+          ],
+          [
+            -80.5683985,
+            28.5488429
+          ],
+          [
+            -80.5684199,
+            28.5489375
+          ],
+          [
+            -80.568459,
+            28.5491816
+          ],
+          [
+            -80.5686114,
+            28.5501179
+          ],
+          [
+            -80.568711,
+            28.55073
+          ],
+          [
+            -80.5688624,
+            28.5516241
+          ],
+          [
+            -80.5690349,
+            28.5527429
+          ],
+          [
+            -80.56975,
+            28.557012
+          ],
+          [
+            -80.5698023,
+            28.557427
+          ],
+          [
+            -80.5705513,
+            28.5618653
+          ],
+          [
+            -80.570594,
+            28.5621244
+          ],
+          [
+            -80.5707158,
+            28.5628619
+          ],
+          [
+            -80.570997,
+            28.564852
+          ],
+          [
+            -80.5713314,
+            28.5666483
+          ],
+          [
+            -80.571542,
+            28.5679901
+          ],
+          [
+            -80.571605,
+            28.5682561
+          ],
+          [
+            -80.5716911,
+            28.568561
+          ],
+          [
+            -80.5717421,
+            28.5687508
+          ],
+          [
+            -80.57201,
+            28.569621
+          ],
+          [
+            -80.5727207,
+            28.5716853
+          ],
+          [
+            -80.5731646,
+            28.5728494
+          ],
+          [
+            -80.5733634,
+            28.57341
+          ],
+          [
+            -80.5735284,
+            28.5738873
+          ],
+          [
+            -80.573634,
+            28.5741568
+          ],
+          [
+            -80.5739741,
+            28.5750968
+          ],
+          [
+            -80.5740561,
+            28.5753481
+          ],
+          [
+            -80.574192,
+            28.575765
+          ],
+          [
+            -80.5744293,
+            28.5763963
+          ],
+          [
+            -80.5745806,
+            28.576752
+          ],
+          [
+            -80.5747182,
+            28.5771894
+          ],
+          [
+            -80.5751235,
+            28.5782724
+          ],
+          [
+            -80.575387,
+            28.578998
+          ],
+          [
+            -80.5761373,
+            28.5810612
+          ],
+          [
+            -80.576478,
+            28.581979
+          ],
+          [
+            -80.5769948,
+            28.5832398
+          ],
+          [
+            -80.5770426,
+            28.5833564
+          ],
+          [
+            -80.577258,
+            28.583882
+          ],
+          [
+            -80.57877,
+            28.5870762
+          ],
+          [
+            -80.5790072,
+            28.587589
+          ],
+          [
+            -80.5791343,
+            28.5878639
+          ],
+          [
+            -80.5793761,
+            28.5883866
+          ],
+          [
+            -80.5799791,
+            28.5896518
+          ],
+          [
+            -80.5808588,
+            28.5912745
+          ],
+          [
+            -80.5817021,
+            28.5924429
+          ],
+          [
+            -80.5820713,
+            28.5928805
+          ],
+          [
+            -80.5822002,
+            28.5930333
+          ],
+          [
+            -80.5828864,
+            28.5938777
+          ],
+          [
+            -80.5865207,
+            28.5982691
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "State Road 401",
+        "category": "highway",
+        "point_lat": 28.41882,
+        "point_lon": -80.6108857,
+        "source_url": "https://www.openstreetmap.org/way/1227702825",
+        "osm_type": "way",
+        "osm_id": 1227702825,
+        "osm_version": 4,
+        "osm_last_edit_utc": "2026-04-27T02:28:34Z",
+        "note": "Selected point on the named state highway; not a claim of the globally nearest highway or a driving distance.",
+        "color": "darkred",
+        "relevant_tags": {
+          "highway": "secondary",
+          "ref": "SR 401"
+        }
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -80.6108857,
+            28.41882
+          ],
+          [
+            -80.6112078,
+            28.4188193
+          ],
+          [
+            -80.6152354,
+            28.4188107
+          ],
+          [
+            -80.6199762,
+            28.4188005
+          ],
+          [
+            -80.6262331,
+            28.418787
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Cape Canaveral town center",
+        "category": "city",
+        "point_lat": 28.3881442,
+        "point_lon": -80.6056464,
+        "source_url": "https://www.openstreetmap.org/relation/1216610",
+        "osm_type": "relation",
+        "osm_id": 1216610,
+        "note": "Nominatim representative point for the administrative town; distance to this center, not to the town boundary and not proof that it is the nearest settlement.",
+        "color": "green"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.6056464,
+          28.3881442
+        ]
+      }
+    }
+  ]
+}
